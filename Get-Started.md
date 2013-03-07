@@ -118,11 +118,3 @@ Starts processing highlights at the given position.
     whispernote.py --start 50 myhighlights.html email@gmail.com gmailpassword user.abc3@m.evernote.com
 
 Starts with the *50th* highlight instead of the first. 
-
-# License 
-
-Copyright (c) Matt Norris and licensed under the MIT license. See the LICENSE file for full details.
-
-# More 
-
-Read the [Whispernote Project Page](http://mattnorris.me/whispernote) for [FAQs and rationale]((http://mattnorris.me/whispernote/more.html).
