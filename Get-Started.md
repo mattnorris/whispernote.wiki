@@ -1,9 +1,3 @@
-# Download 
-
-Download whispernote.py. 
-
-# Run 
-
 Open a terminal and run... 
 
     whispernote.py myhighlights.html email@gmail.com gmailpassword user.abc3@m.evernote.com
