@@ -1,7 +1,7 @@
 ## Why not use My Clippings.txt? 
 I could have, but I really liked the ability to open the highlight on my device's native Kindle app, right from its link in Evernote. `My Clippings.txt` is missing a crucial piece of info to do this, the *Amazon Standard Identification Number* ([ASIN](http://en.wikipedia.org/wiki/Amazon_Standard_Identification_Number)). 
 
-**Find a web service to look up the ASIN and build the link?**
+### Find a web service to look up the ASIN and build the link?
 
 ![Ain't nobody got time for that!](http://media.tumblr.com/tumblr_mcy3m9gCjv1r8l20v.gif)
 
