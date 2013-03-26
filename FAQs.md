@@ -3,7 +3,7 @@ I could have, but I really liked the ability to open the highlight on my device'
 
 ### Find a web service to look up the ASIN and build the link?
 
-![Ain't nobody got time for that!](http://media.tumblr.com/tumblr_mcy3m9gCjv1r8l20v.gif)
+![Ain't nobody got time for that!](https://lh4.googleusercontent.com/-ykVNgLoT0JI/UVESIJxlGuI/AAAAAAAAApg/zoXgFIgKdUY/s500/aint-nobody-got-time-for-that.jpg)
 
 ## Why use Gmail? 
 
