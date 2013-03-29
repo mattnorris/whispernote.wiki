@@ -5,6 +5,6 @@ I could have, but I really liked the ability to **open the Kindle highlight dire
 
 ## Why use Gmail? 
 
-It's possible to connect to Evernote with OAuth and create notes. But then you have to worry about sign-in and tokens and URL parameters, etc, etc. It's much easier to take advantage of Evernote's fantastic email capabilities. 
+It's possible to connect to Evernote with OAuth and create notes. But then you have to worry about sign-in and tokens and URL parameters and so on and so forth. It's much easier to take advantage of Evernote's fantastic email capabilities. 
 
 To summarize, see my previous answer. 
