@@ -25,6 +25,16 @@ This is the basic structure of the functioning Jekyll site. *Italicized items* n
 - **index.html** - The site's index page; this page will [define variables](https://github.com/mojombo/jekyll/wiki/yaml-front-matter) used by the templates in the **_layouts** directory. 
 - **another-site-page.html** - Another example to accompany **index.html**
 
+## GitHub Pages Directory Structure
+
+GitHub organizes its files in this format: 
+
+`https://raw.github.com/{username}/{project-name}/{branch}/{folder}/{subfolder}/{filename}`
+
+So to reference an image from my GitHub Pages branch _(gh-pages)_ for the wiki, I used: 
+
+https://raw.github.com/mattnorris/whispernote/gh-pages/assets/img/whispernote-github-wiki-banner.jpg
+
 ## Instructions
 
 ### Bootstrap 
