@@ -1,7 +1,9 @@
 ## Why not use My Clippings.txt? 
 I could have, but I really liked the ability to **open the Kindle highlight directly from Evernote**. `My Clippings.txt` is missing a crucial piece of info to do this, the *Amazon Standard Identification Number* ([ASIN](http://en.wikipedia.org/wiki/Amazon_Standard_Identification_Number)). I could try to find a web service that would accurately look up the ASIN and build the link, but...
 
-![Ain't nobody got time for that!](https://lh4.googleusercontent.com/-ykVNgLoT0JI/UVESIJxlGuI/AAAAAAAAApg/zoXgFIgKdUY/s500/aint-nobody-got-time-for-that.jpg)
+<p align="center">
+<img src="https://lh4.googleusercontent.com/-ykVNgLoT0JI/UVESIJxlGuI/AAAAAAAAApg/zoXgFIgKdUY/s500/aint-nobody-got-time-for-that.jpg" alt="Ain't nobody got time for that!"/>
+</p>
 
 ## Why use Gmail? 
 
