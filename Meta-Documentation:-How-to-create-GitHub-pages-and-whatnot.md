@@ -1,6 +1,6 @@
 # Jekyll & Bootstrap
 
-## Build Status
+## Current Build Status
 [![Build Status](https://drone.io/github.com/mattnorris/whispernote/status.png)](https://drone.io/github.com/mattnorris/whispernote/latest)
 
 ## Project Notes & Documentation
