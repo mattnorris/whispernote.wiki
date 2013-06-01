@@ -1,10 +1,10 @@
-# Jekyll & Bootstrap
+This page contains information about this project itself. It's the "meta" project page, if you will. 
 
-## Project Notes & Documentation
+# Jekyll & Bootstrap
 
 I used [Jekyll](https://github.com/mojombo/jekyll) and [Bootstrap](http://twitter.github.com/bootstrap/) to create my GitHub Project Pages. 
 
-## Project Directory Structure
+# Project Directory Structure
 
 This is the basic structure of the functioning Jekyll site. *Italicized items* not strictly required by the site (or copied over for that matter), but make the project easier to manage. 
 
@@ -26,7 +26,7 @@ This is the basic structure of the functioning Jekyll site. *Italicized items* n
 - **index.html** - The site's index page; this page will [define variables](https://github.com/mojombo/jekyll/wiki/yaml-front-matter) used by the templates in the **_layouts** directory. 
 - **another-site-page.html** - Another example to accompany **index.html**
 
-## GitHub Pages Directory Structure
+# GitHub Pages Directory Structure
 
 GitHub organizes its files in this format: 
 
@@ -36,11 +36,11 @@ So to reference an image from my GitHub Pages branch _(gh-pages)_ for the wiki, 
 
 https://raw.github.com/mattnorris/whispernote/gh-pages/assets/img/whispernote-github-wiki-banner.jpg
 
-## Instructions
+# Instructions
 
-### Bootstrap 
+## Bootstrap 
 
-#### Styles
+### Styles
 
 We will be using the method [described here](http://stackoverflow.com/a/10505295/154065) to customize Bootstrap. 
 
@@ -52,11 +52,11 @@ We will be using the method [described here](http://stackoverflow.com/a/10505295
 5. Still in *bootstrap.less*, add the line `@import "bootstrap-extended.less";` just above `@import "../../lib/bootstrap/less/utilities.less";`. This will include extra styles, like "jumbotron", not included in Bootstrap by default.
 6. Add your custom styles and overrides in *bootstrap.less* and *variables.less*. 
 
-#### JavaScript 
+### JavaScript 
 
 Make sure *bootstrap.min.js* is in *assets/js/*. 
 
-### Font Awesome
+## Font Awesome
 
 We will be using a modified version of [these instructions](http://fortawesome.github.com/Font-Awesome/#integration) to install Font Awesome for LESS. 
 
@@ -64,6 +64,6 @@ We will be using a modified version of [these instructions](http://fortawesome.g
 2. Copy *font-awesome.less* into *assets/css/*. 
 3. Open *bootstrap.less* and replace `@import "sprites.less";` with `@import "font-awesome.less";`. 
 
-## Compiling 
+# Compiling 
 
 Use [watch-less](https://github.com/jgreene/watch-less) and *jekyll* to compile your styles and generate your site, respectively. 
