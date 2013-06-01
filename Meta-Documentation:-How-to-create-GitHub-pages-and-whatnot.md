@@ -1,8 +1,5 @@
 # Jekyll & Bootstrap
 
-## Build Status
-[![Build Status](https://drone.io/github.com/mattnorris/whispernote/status.png)](https://drone.io/github.com/mattnorris/whispernote/latest)
-
 ## Project Notes & Documentation
 
 I used [Jekyll](https://github.com/mojombo/jekyll) and [Bootstrap](http://twitter.github.com/bootstrap/) to create my GitHub Project Pages. 
