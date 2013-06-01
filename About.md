@@ -1,4 +1,6 @@
-This page contains information about this project itself. It's the "meta" project page, if you will. 
+This page contains information about the project itself. 
+
+[![Build Status](https://drone.io/github.com/mattnorris/whispernote/status.png)](https://drone.io/github.com/mattnorris/whispernote/latest)
 
 # Jekyll & Bootstrap
 
