@@ -67,11 +67,3 @@ We will be using a modified version of [these instructions](http://fortawesome.g
 ## Compiling 
 
 Use [watch-less](https://github.com/jgreene/watch-less) and *jekyll* to compile your styles and generate your site, respectively. 
-
-## Fonts
-
-### Evernote
-
-    // The Evernote font
-    @import url("http://fonts.googleapis.com/css?family=PT+Serif");
-    @customSerifFont: 'PT Serif', serif;
